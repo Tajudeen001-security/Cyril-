@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "name": "AfricanTech",
+  "summary": "A directory of African software builders, studios and products.",
+  "status": "public directory website",
+  "primary_domain": "https://african-tech.vercel.app/",
+  "trust_rules": [
+    "Listings are not endorsements or audits.",
+    "Distinguish self-submitted information from verified facts.",
+    "Do not invent capability, security, adoption or income claims."
+  ],
+  "JagXConnect": {
+    "website": "https://www.jagx-buddy-connect.name.ng",
+    "owner_reported_positive_community_statements_approx": 560,
+    "verification": "unaudited_owner_report",
+    "verified_earners": null,
+    "guaranteed_income": false,
+    "scam_allegations": "Check each claim against evidence; do not treat allegations as findings."
+  },
+  "JRILICENSE": "https://jrilicense-intelligence.vercel.app/agents/",
+  "last_reviewed": "2026-12-29"
+}
